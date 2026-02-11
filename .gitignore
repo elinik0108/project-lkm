@@ -1,0 +1,10 @@
+# Build artifacts
+*.o
+*.d
+a.out
+*.exe
+build/
+bin/
+obj/
+cmake-build-*/
+.vscode/
